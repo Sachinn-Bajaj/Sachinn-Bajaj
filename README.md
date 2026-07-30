@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Sachin Bajaj 👋
 
-<!--
-**Sachinn-Bajaj/Sachinn-Bajaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I am a BCA student passionate about Data Analytics and Business Intelligence. I enjoy working with data, building dashboards, and solving business problems using data-driven insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+
+- Microsoft Excel
+- SQL
+- Power BI
+- Python
+- MySQL
+- Google Sheets
+
+## 📚 Currently Learning
+
+- Advanced SQL
+- Power BI
+- Python for Data Analysis
+
+## 📂 Upcoming Projects
+
+- Blinkit Sales Analysis
+- HR Analytics Dashboard
+- Netflix Data Analysis
+- SQL Music Store Analysis
+
+## 📫 Connect with Me
+
+LinkedIn:
+www.linkedin.com/in/sachinn-bajaj1615
+
+Email:
+sachinbajaj1619@gmail.com
